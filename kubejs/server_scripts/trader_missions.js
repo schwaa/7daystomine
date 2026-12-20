@@ -151,6 +151,9 @@ PlayerEvents.tick(event => {
     const surfaceY = level.getHeight('motion_blocking_no_leaves', tx, tz);
     const server = level.server;
 
+    // Mark spawned first so a script error can never re-run this and stack chests
+    data.putBoolean('supplySpawned', true);
+
     // Place supply chest with the Trader Supply Satchel + bonus loot
     const block = level.getBlock(tx, surfaceY, tz);
     block.set('minecraft:chest');
@@ -165,7 +168,6 @@ PlayerEvents.tick(event => {
       server.runCommandSilent(`summon minecraft:zombie ${gx} ${surfaceY} ${gz}`);
     }
 
-    data.putBoolean('supplySpawned', true);
     player.tell(Text.yellow(`[Trader Mission] Supply crate spotted at X: ${tx}, Y: ${surfaceY}, Z: ${tz}!`));
   }
 });
