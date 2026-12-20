@@ -1,6 +1,26 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/enhancedai/Mobs/Break anger/break_anger_config.json"
+hash = "f8e69c88a3d84a154f46c91799d69af204b528cc4f0833b1fab6a9327c53687f"
+
+[[files]]
+file = "config/enhancedai/Mobs/Shielding/shield_block_chance.json"
+hash = "7ea561e710209e18c03bb98ff4a2d4861e668723365b62a9c428e7e8a0cbedc2"
+
+[[files]]
+file = "config/enhancedai/common.toml"
+hash = "d67e00a22ca8f84da30375ff25589849f7914d11f666be1408b79e610924ff9a"
+
+[[files]]
+file = "config/hordes-client.toml"
+hash = "cb75b17d7036b7fe18527a4a491e57d11895a398d380a1db218ccb20bac75416"
+
+[[files]]
+file = "config/hordes-common.toml"
+hash = "a0f74ab84d12099d10c33c578a799e1596b954664a7decc41e07360e5c1bb807"
+
+[[files]]
 file = "config/incontrol/spawn.json"
 hash = "19f7ea85a81ad1dc3e165da15b44894774f57992cfb92ff2a3cd369dc2e030b7"
 
