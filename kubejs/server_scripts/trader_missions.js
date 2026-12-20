@@ -4,6 +4,36 @@
 //   /mission bounty <player>
 //   /mission turnin <player>
 
+// Weighted reward pool (item IDs verified against the installed 1.20.1 jars)
+const REWARD_POOL = [
+  { id: 'minecraft:emerald', count: 8, weight: 20 },
+  { id: 'minecraft:diamond', count: 2, weight: 10 },
+  { id: 'minecraft:golden_apple', count: 1, weight: 8 },
+  { id: 'firstaid:bandage', count: 4, weight: 14 },
+  { id: 'firstaid:plaster', count: 4, weight: 14 },
+  { id: 'firstaid:morphine', count: 2, weight: 8 },
+  { id: 'mekanism:ingot_steel', count: 4, weight: 10 },
+  { id: 'mekanism:basic_control_circuit', count: 2, weight: 7 },
+  { id: 'securitycraft:universal_block_reinforcer_lvl1', count: 1, weight: 4 },
+  { id: 'sophisticatedbackpacks:upgrade_base', count: 1, weight: 4 },
+  { id: 'sophisticatedbackpacks:iron_backpack', count: 1, weight: 2 },
+  { id: 'waystones:warp_scroll', count: 1, weight: 5 }
+];
+
+function rollReward(player) {
+  let total = 0;
+  REWARD_POOL.forEach(r => { total += r.weight; });
+  let roll = Math.random() * total;
+  for (const r of REWARD_POOL) {
+    roll -= r.weight;
+    if (roll < 0) {
+      player.give(Item.of(r.id, r.count));
+      player.tell(Text.gray(`[Trader] Bonus: ${r.count}x ${r.id}`));
+      return;
+    }
+  }
+}
+
 const BOUNTY_TARGETS = [
   { id: 'minecraft:zombie', name: 'Zombies', count: 10 },
   { id: 'minecraft:skeleton', name: 'Skeletons', count: 8 },
@@ -93,7 +123,8 @@ ServerEvents.commandRegistry(event => {
                 data.putBoolean('activeSupply', false);
                 data.putBoolean('supplySpawned', false);
                 player.give(Item.of('minecraft:emerald', 16));
-                player.give(Item.of('minecraft:diamond', 2));
+                rollReward(player);
+                rollReward(player);
                 player.tell(Text.green('[Trader] Supply Satchel received! Here is your payout.'));
                 rewarded = true;
               }
@@ -103,7 +134,7 @@ ServerEvents.commandRegistry(event => {
             if (data.getBoolean('activeBounty') && data.getInt('bountyProgress') >= data.getInt('bountyGoal')) {
               data.putBoolean('activeBounty', false);
               player.give(Item.of('minecraft:emerald', 12));
-              player.give(Item.of('minecraft:golden_apple', 2));
+              rollReward(player);
               player.tell(Text.green('[Trader] Bounty confirmed! Here is your reward.'));
               rewarded = true;
             }

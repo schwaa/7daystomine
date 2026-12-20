@@ -25,12 +25,84 @@ file = "config/incontrol/spawn.json"
 hash = "19f7ea85a81ad1dc3e165da15b44894774f57992cfb92ff2a3cd369dc2e030b7"
 
 [[files]]
+file = "config/lostcities/common.toml"
+hash = "64aa0ed138da5b7a317e2671d1fd8222284eb3fe0ff83d6a5f665e61f6a067dd"
+
+[[files]]
+file = "config/lostcities/profiles/ancient.json"
+hash = "fa9e00b33a10769a1bf03638c23a0a2eb47f0541ab41bd68c97b8e3faac92301"
+
+[[files]]
+file = "config/lostcities/profiles/atlantis.json"
+hash = "963e21f42dc3a0dee7fb2966b884493410a87329c7a3f23e45daab1cadae99c2"
+
+[[files]]
+file = "config/lostcities/profiles/bio_wasteland.json"
+hash = "9e4456d335e921578e063675512f8d2e4d7f338120c48d7b70b8a0ba296a27fc"
+
+[[files]]
+file = "config/lostcities/profiles/biosphere.json"
+hash = "8a950156527146f5dae8bd2267d9d6b7ebba8bdc0083feebbaf4342ca7364f2d"
+
+[[files]]
+file = "config/lostcities/profiles/biosphere_caves.json"
+hash = "971924c78534ea1c2f4001c409801f2341efa7d1e8e7cc869c0b3217b83ee1b5"
+
+[[files]]
+file = "config/lostcities/profiles/cavern.json"
+hash = "9d5679de380113746b9639b09aefa2186cada05ae9f4e8fd0614d78d268a0fa4"
+
+[[files]]
+file = "config/lostcities/profiles/default.json"
+hash = "5c24b17ca073eb936712b6af5d640cee3d53061efc8f1d95bc96b0d6daad999b"
+
+[[files]]
+file = "config/lostcities/profiles/floating.json"
+hash = "b4895de5df3d9c7a3c482a7809b1e3fd64a4a4b8659cb9e74a3b0859535c1f12"
+
+[[files]]
+file = "config/lostcities/profiles/largecities.json"
+hash = "525b0b4de8e6fad45182ed9c2493e0d6d991aa35106b26f9381b70b73794651c"
+
+[[files]]
+file = "config/lostcities/profiles/nodamage.json"
+hash = "358ff92af99e7e7958c122ccbca6c72988e0a424588c06569a08db292b6570b3"
+
+[[files]]
+file = "config/lostcities/profiles/onlycities.json"
+hash = "d502d075c950f6f1775c00e1b8019720ea4846b02c58f04b18a10ed758770e69"
+
+[[files]]
+file = "config/lostcities/profiles/rarecities.json"
+hash = "c7386dd6c6947b85911b55ca861ac6d05f2e4349e92becf424708b83b4e3c279"
+
+[[files]]
+file = "config/lostcities/profiles/safe.json"
+hash = "f5e8042fefd62c5192a4cc9b0888c3c84d38921279f933935a9497122a134d1c"
+
+[[files]]
+file = "config/lostcities/profiles/space.json"
+hash = "e1f7d622a52a4b6f88e199e7a1ac842a2d3375ff6ec595c6e28c6c8a6f602426"
+
+[[files]]
+file = "config/lostcities/profiles/tallbuildings.json"
+hash = "5d95b9ba932a23433a812be4d52d837e4ac1fe986ba551099b3fb2ea285cbe63"
+
+[[files]]
+file = "config/lostcities/profiles/void_outside.json"
+hash = "a4f8f2651e26ead1b94765bce7d22ecd877f66ab29753855e5e7ba518ed0e29b"
+
+[[files]]
+file = "config/lostcities/profiles/wasteland.json"
+hash = "ffbdf4d281f7f970aa922c7b046e473a0443aadc16fc2d8de56b47646500631c"
+
+[[files]]
 file = "kubejs/server_scripts/horde_night.js"
 hash = "a5b801604613992425d4e94aa137850d7b9d3cae6a1634a6798f5988730f1383"
 
 [[files]]
 file = "kubejs/server_scripts/trader_missions.js"
-hash = "f4bc789661be65111ed38cbd23d9f5af4ba6b22958d8e51aafd0113f05a4655a"
+hash = "0c6696f4274601001835f7fb2a5352ad8aee823f967432a6ef5fd9ad4ab2b9f4"
 
 [[files]]
 file = "mods/alexs-caves.pw.toml"
