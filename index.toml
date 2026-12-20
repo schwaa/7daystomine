@@ -24,6 +24,11 @@ hash = "8e9376087852491eb52037279506fefc45e174303530630e8b8afa571b1bd697"
 metafile = true
 
 [[files]]
+file = "mods/amendments.pw.toml"
+hash = "4327ca177fdbd9cfc0c2f442bec68899b6c8e8eb46f0e6b04548178c244b6a84"
+metafile = true
+
+[[files]]
 file = "mods/amplified-nether.pw.toml"
 hash = "cef2376defe17036e01c528193c6d40814ea2d639630253ecc609915ad44c7e0"
 metafile = true
