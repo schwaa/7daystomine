@@ -224,6 +224,11 @@ hash = "0db85b53cd32bb1d23c33273deaef58bd0f0429a180d171e3f02fe0ab86b0fe2"
 metafile = true
 
 [[files]]
+file = "mods/falling-tree.pw.toml"
+hash = "86b3c9e86555e4cf9fdbe6bb25f0d9e50da421222eb381f81841d5ef8b8270c2"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "349c06c50fa315e9eb618d115f7d1391062706021c645e14f86afae3109d4662"
 metafile = true
