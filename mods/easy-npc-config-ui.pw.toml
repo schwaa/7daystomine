@@ -1,0 +1,13 @@
+name = "Easy NPC: Config UI"
+filename = "easy_npc_config_ui-forge-1.20.1-7.23.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cc9e241d1c9b056a4a59bf0a822b37f919437978"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10426456
+project-id = 1214728

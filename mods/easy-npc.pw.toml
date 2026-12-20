@@ -1,0 +1,13 @@
+name = "Easy NPC"
+filename = "easy_npc_bundle-forge-1.20.1-7.23.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d6f0d927691bec920955759fcb19e51f931da093"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10426468
+project-id = 559312

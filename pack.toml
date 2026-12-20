@@ -1,0 +1,13 @@
+name = "7 Days to Mine"
+author = "zwar"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f4e654acea3341893e2cc2d8c791469ee928c898b08343f7cd62cbd5584c7a6b"
+
+[versions]
+forge = "47.4.32"
+minecraft = "1.20.1"

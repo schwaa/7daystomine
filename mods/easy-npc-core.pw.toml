@@ -1,0 +1,13 @@
+name = "Easy NPC: Core"
+filename = "easy_npc-forge-1.20.1-7.23.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3bfc58d450ef5eb81964aa90d5b0f89bc9a27363"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10426437
+project-id = 1308987
