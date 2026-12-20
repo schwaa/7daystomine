@@ -13,6 +13,14 @@ file = "config/enhancedai/common.toml"
 hash = "d67e00a22ca8f84da30375ff25589849f7914d11f666be1408b79e610924ff9a"
 
 [[files]]
+file = "config/firstaid-client.toml"
+hash = "786bde3b8337c5c33e67572efb7dbcc6830b4af010df1bb927c5340cbdaddcda"
+
+[[files]]
+file = "config/firstaid-common.toml"
+hash = "a1d046fb5fc9fd82d545c2aff4fdca3a19a666e97243f0b09df8ccdada97cd1a"
+
+[[files]]
 file = "config/hordes-client.toml"
 hash = "cb75b17d7036b7fe18527a4a491e57d11895a398d380a1db218ccb20bac75416"
 
@@ -95,6 +103,18 @@ hash = "a4f8f2651e26ead1b94765bce7d22ecd877f66ab29753855e5e7ba518ed0e29b"
 [[files]]
 file = "config/lostcities/profiles/wasteland.json"
 hash = "ffbdf4d281f7f970aa922c7b046e473a0443aadc16fc2d8de56b47646500631c"
+
+[[files]]
+file = "config/securitycraft-client.toml"
+hash = "ddeeeb4bd6a01136808a62543fad87da1ee84d3a386c29781b7f04781b3c226a"
+
+[[files]]
+file = "defaultconfigs/firstaid-server.toml"
+hash = "590ec33a681ef820f16e9245d48e04f6613199b4ab4fa237005fa594501bbd2d"
+
+[[files]]
+file = "defaultconfigs/securitycraft-server.toml"
+hash = "0431136eb04d0189e0dc83cef51a7ea1aee403cba64cd1b71c2eea82ff930c64"
 
 [[files]]
 file = "kubejs/data/bountiful/bounty_decrees/bountiful/armorer.json"
