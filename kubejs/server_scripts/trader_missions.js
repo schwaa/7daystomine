@@ -81,9 +81,15 @@ ServerEvents.commandRegistry(event => {
 
             // Check Supply Satchel turn-in
             if (data.getBoolean('activeSupply')) {
-              const satchel = Item.of('minecraft:chest', '{display:{Name:\'{"text":"Trader Supply Satchel","color":"gold"}\'},TraderSatchel:1b}');
-              if (player.inventory.count(item => item.nbt && item.nbt.getBoolean('TraderSatchel')) > 0) {
-                player.inventory.clear(item => item.nbt && item.nbt.getBoolean('TraderSatchel'));
+              let satchelFound = false;
+              for (const item of player.inventory.allItems) {
+                if (item.nbt && item.nbt.getBoolean('TraderSatchel')) {
+                  item.shrink(1);
+                  satchelFound = true;
+                  break;
+                }
+              }
+              if (satchelFound) {
                 data.putBoolean('activeSupply', false);
                 data.putBoolean('supplySpawned', false);
                 player.give(Item.of('minecraft:emerald', 16));
@@ -110,6 +116,21 @@ ServerEvents.commandRegistry(event => {
           })
         )
       )
+
+      // 4. Abandon any stuck mission
+      .then(Commands.literal('abandon')
+        .then(Commands.argument('player', Arguments.PLAYER.create(event))
+          .executes(ctx => {
+            const player = Arguments.PLAYER.getResult(ctx, 'player');
+            const data = player.persistentData;
+            data.putBoolean('activeSupply', false);
+            data.putBoolean('supplySpawned', false);
+            data.putBoolean('activeBounty', false);
+            player.tell(Text.gray('[Trader] Your missions have been abandoned.'));
+            return 1;
+          })
+        )
+      )
   );
 });
 
@@ -131,9 +152,11 @@ PlayerEvents.tick(event => {
     const server = level.server;
 
     // Place supply chest with the Trader Supply Satchel + bonus loot
-    server.runCommandSilent(
-      `setblock ${tx} ${surfaceY} ${tz} minecraft:chest{Items:[{Slot:13b,id:"minecraft:chest",Count:1b,tag:{display:{Name:'{"text":"Trader Supply Satchel","color":"gold"}'},TraderSatchel:1b}},{Slot:11b,id:"minecraft:cooked_beef",Count:8b},{Slot:15b,id:"minecraft:iron_ingot",Count:6b}]}`
-    );
+    const block = level.getBlock(tx, surfaceY, tz);
+    block.set('minecraft:chest');
+    block.inventory.insertItem(Item.of('minecraft:chest', { TraderSatchel: true, display: { Name: '{"text":"Trader Supply Satchel","color":"gold"}' } }), false);
+    block.inventory.insertItem(Item.of('minecraft:cooked_beef', 8), false);
+    block.inventory.insertItem(Item.of('minecraft:iron_ingot', 6), false);
 
     // Spawn 4 guard zombies around the crate
     for (let i = 0; i < 4; i++) {
@@ -154,6 +177,7 @@ EntityEvents.death(event => {
 
   const data = killer.persistentData;
   if (!data.getBoolean('activeBounty')) return;
+  if (data.getInt('bountyProgress') >= data.getInt('bountyGoal')) return;
 
   if (event.entity.type === data.getString('bountyMob')) {
     const progress = data.getInt('bountyProgress') + 1;

@@ -30,7 +30,7 @@ hash = "a5b801604613992425d4e94aa137850d7b9d3cae6a1634a6798f5988730f1383"
 
 [[files]]
 file = "kubejs/server_scripts/trader_missions.js"
-hash = "ddfe4b07cfff43a2193cd32583570daddf3ab57be3f56e0bab15a31fdf28ca7b"
+hash = "a845b19bb5f31206593665d45e309edba4c6d957518f800aefe3ca2ac384c208"
 
 [[files]]
 file = "mods/alexs-caves.pw.toml"
