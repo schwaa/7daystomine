@@ -1,0 +1,9 @@
+[
+  {
+    "dimension": "minecraft:the_nether",
+    "hostile": true,
+    "healthmultiply": 1.25,
+    "damagemultiply": 1.2,
+    "result": "default"
+  }
+]

@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/incontrol/spawn.json"
+hash = "19f7ea85a81ad1dc3e165da15b44894774f57992cfb92ff2a3cd369dc2e030b7"
+
+[[files]]
+file = "kubejs/server_scripts/horde_night.js"
+hash = "3b5bd895ae9b899c2317040b693ecdc937a0aea23d93f3dcd6209d4cd22a78d3"
+
+[[files]]
 file = "mods/alexs-caves.pw.toml"
 hash = "6f864eef65f9a38f57eb0cc6fc71469b36ea70444a10c3e27502d617c5eaf917"
 metafile = true
