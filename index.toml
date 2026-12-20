@@ -18,7 +18,7 @@ hash = "cb75b17d7036b7fe18527a4a491e57d11895a398d380a1db218ccb20bac75416"
 
 [[files]]
 file = "config/hordes-common.toml"
-hash = "a0f74ab84d12099d10c33c578a799e1596b954664a7decc41e07360e5c1bb807"
+hash = "57eb4490b8eec8dc1b77c342d6fe0ca273cc9513240cdfc65fb6050622693bf2"
 
 [[files]]
 file = "config/incontrol/spawn.json"
@@ -26,7 +26,7 @@ hash = "19f7ea85a81ad1dc3e165da15b44894774f57992cfb92ff2a3cd369dc2e030b7"
 
 [[files]]
 file = "kubejs/server_scripts/horde_night.js"
-hash = "3b5bd895ae9b899c2317040b693ecdc937a0aea23d93f3dcd6209d4cd22a78d3"
+hash = "a5b801604613992425d4e94aa137850d7b9d3cae6a1634a6798f5988730f1383"
 
 [[files]]
 file = "mods/alexs-caves.pw.toml"

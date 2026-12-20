@@ -1,5 +1,7 @@
 // 7 Days to Mine - 7-Day Horde & Dimension Escalation
 const HORDE_INTERVAL = 7;
+// Dusk (13000) to dawn (23000)
+const HORDE_DURATION = 10000;
 
 LevelEvents.tick(event => {
   const { level, server } = event;
@@ -24,6 +26,9 @@ LevelEvents.tick(event => {
         player.tell(Text.darkRed('The Nether senses the 7th night. The horde here is relentless!'));
       } else if (dim === 'twilightforest:twilight_forest') {
         player.tell(Text.gold('The Twilight Forest stirs. Horde mobs are empowered!'));
+        server.runCommandSilent(`hordes start ${player.username} ${HORDE_DURATION}`);
+      } else if (dim === 'minecraft:overworld') {
+        server.runCommandSilent(`hordes start ${player.username} ${HORDE_DURATION}`);
       }
     });
   }
