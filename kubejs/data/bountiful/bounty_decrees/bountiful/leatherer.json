@@ -1,0 +1,12 @@
+{
+  "objectives": [
+    "leatherer_objs",
+    "_all_objs",
+    "sdtm_objs"
+  ],
+  "rewards": [
+    "leatherer_rews",
+    "_all_rews",
+    "sdtm_rews"
+  ]
+}

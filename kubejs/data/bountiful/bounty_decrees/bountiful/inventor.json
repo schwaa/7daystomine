@@ -1,0 +1,12 @@
+{
+  "objectives": [
+    "inventor_objs",
+    "_all_objs",
+    "sdtm_objs"
+  ],
+  "rewards": [
+    "inventor_rews",
+    "_all_rews",
+    "sdtm_rews"
+  ]
+}

@@ -97,6 +97,62 @@ file = "config/lostcities/profiles/wasteland.json"
 hash = "ffbdf4d281f7f970aa922c7b046e473a0443aadc16fc2d8de56b47646500631c"
 
 [[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/armorer.json"
+hash = "fdf3bea372121940eba3d14fb499052ecfc513c7a424bbe71c54b150155c8797"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/butcher.json"
+hash = "ca84f516b1ddf4d4d18b79b12df1a888ca72a45e49468b7b035612c2f6d2f797"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/cleric.json"
+hash = "c75c8384d5d304ee2e45f9ec7f890b766e2e48a6c1b2dda011b3b9b966df6519"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/farmer.json"
+hash = "cda36e63b54d4acb7566b6b326adb8094287dc87a8fa9668059dd1d076fc8aaa"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/fisherman.json"
+hash = "e1778b3547d35ae9f9645fca02e5e9cfa0b420798759d654ddd1b004d190c63e"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/fletcher.json"
+hash = "a592189352c19dfd3e0950df5eeaa16c1e9a14c03e0f9372ddbfdf613959ef90"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/inventor.json"
+hash = "57e378cebaecb3d63df9a65c64b24204ac49e8bc2952825de9b4e4db57bd4777"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/leatherer.json"
+hash = "c43f49a646a2bf0385dc445bc3d589d095f97881e3aa1b83273449cd8b27b0a7"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/librarian.json"
+hash = "ea63433f2bd40ecbf09e87a7e9ca289299cd1c345d33ebeebcb2e2d3280a8f31"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/mapper.json"
+hash = "6e56efd18ca4b73a047d06e47cca4e2c5a1b06b5494666b8828625b62c044f4f"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/shepherd.json"
+hash = "496b25cb5176428ef89e6ae7c48e76daeb30eef3548a59c334683d022501a185"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/bountiful/toolsmith.json"
+hash = "1226a78f3d8abe16d466ff502dd86166fe9f10cb6788fa9adb89832a598a1466"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/bountiful/sdtm_objs.json"
+hash = "19ee8d32a47ccdcc9a0aa21a76b12c29a037adc9f5b8d40ed026816da8aa60b8"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/bountiful/sdtm_rews.json"
+hash = "038c452605d87cedd3e2dc1be1a33d42622cd530308c5c32182dc06bf7110d09"
+
+[[files]]
 file = "kubejs/server_scripts/horde_night.js"
 hash = "a5b801604613992425d4e94aa137850d7b9d3cae6a1634a6798f5988730f1383"
 

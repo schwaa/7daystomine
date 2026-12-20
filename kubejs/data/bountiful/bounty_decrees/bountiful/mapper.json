@@ -1,0 +1,12 @@
+{
+  "objectives": [
+    "mapper_objs",
+    "_all_objs",
+    "sdtm_objs"
+  ],
+  "rewards": [
+    "mapper_rews",
+    "_all_rews",
+    "sdtm_rews"
+  ]
+}

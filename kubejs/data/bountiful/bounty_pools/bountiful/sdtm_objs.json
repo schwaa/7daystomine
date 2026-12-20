@@ -1,0 +1,69 @@
+{
+  "content": {
+    "sdtm_obj_zombie": {
+      "type": "entity",
+      "timeMult": 6.0,
+      "content": "minecraft:zombie",
+      "amount": {
+        "min": 3,
+        "max": 12
+      },
+      "unitWorth": 250
+    },
+    "sdtm_obj_skeleton": {
+      "type": "entity",
+      "timeMult": 6.0,
+      "content": "minecraft:skeleton",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 275
+    },
+    "sdtm_obj_rotten_flesh": {
+      "type": "item",
+      "content": "minecraft:rotten_flesh",
+      "amount": {
+        "min": 8,
+        "max": 32
+      },
+      "unitWorth": 40
+    },
+    "sdtm_obj_bone": {
+      "type": "item",
+      "content": "minecraft:bone",
+      "amount": {
+        "min": 8,
+        "max": 32
+      },
+      "unitWorth": 50
+    },
+    "sdtm_obj_cooked_beef": {
+      "type": "item",
+      "content": "minecraft:cooked_beef",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 125
+    },
+    "sdtm_obj_iron_ingot": {
+      "type": "item",
+      "content": "minecraft:iron_ingot",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 200
+    },
+    "sdtm_obj_coal": {
+      "type": "item",
+      "content": "minecraft:coal",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 65
+    }
+  }
+}

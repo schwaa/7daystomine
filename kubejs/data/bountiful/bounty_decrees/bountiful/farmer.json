@@ -1,0 +1,13 @@
+{
+  "objectives": [
+    "farmer_objs",
+    "_all_objs",
+    "sdtm_objs"
+  ],
+  "rewards": [
+    "farmer_rews",
+    "_all_rews",
+    "_gardening_rews",
+    "sdtm_rews"
+  ]
+}

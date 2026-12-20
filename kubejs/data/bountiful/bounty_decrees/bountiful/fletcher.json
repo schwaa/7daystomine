@@ -1,0 +1,12 @@
+{
+  "objectives": [
+    "fletcher_objs",
+    "_all_objs",
+    "sdtm_objs"
+  ],
+  "rewards": [
+    "fletcher_rews",
+    "_all_rews",
+    "sdtm_rews"
+  ]
+}

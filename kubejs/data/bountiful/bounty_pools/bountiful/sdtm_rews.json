@@ -1,0 +1,52 @@
+{
+  "content": {
+    "sdtm_rew_bandage": {
+      "type": "item",
+      "content": "firstaid:bandage",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 300
+    },
+    "sdtm_rew_morphine": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "firstaid:morphine",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 900
+    },
+    "sdtm_rew_steel": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "mekanism:ingot_steel",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 400
+    },
+    "sdtm_rew_warp_scroll": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "waystones:warp_scroll",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200
+    },
+    "sdtm_rew_emerald": {
+      "type": "item",
+      "content": "minecraft:emerald",
+      "amount": {
+        "min": 1,
+        "max": 6
+      },
+      "unitWorth": 1000
+    }
+  }
+}

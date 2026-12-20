@@ -1,0 +1,12 @@
+{
+  "objectives": [
+    "librarian_objs",
+    "_all_objs",
+    "sdtm_objs"
+  ],
+  "rewards": [
+    "librarian_rews",
+    "_all_rews",
+    "sdtm_rews"
+  ]
+}
