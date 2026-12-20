@@ -29,6 +29,10 @@ file = "kubejs/server_scripts/horde_night.js"
 hash = "a5b801604613992425d4e94aa137850d7b9d3cae6a1634a6798f5988730f1383"
 
 [[files]]
+file = "kubejs/server_scripts/trader_missions.js"
+hash = "ddfe4b07cfff43a2193cd32583570daddf3ab57be3f56e0bab15a31fdf28ca7b"
+
+[[files]]
 file = "mods/alexs-caves.pw.toml"
 hash = "6f864eef65f9a38f57eb0cc6fc71469b36ea70444a10c3e27502d617c5eaf917"
 metafile = true
