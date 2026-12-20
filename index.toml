@@ -101,6 +101,10 @@ file = "kubejs/server_scripts/horde_night.js"
 hash = "a5b801604613992425d4e94aa137850d7b9d3cae6a1634a6798f5988730f1383"
 
 [[files]]
+file = "kubejs/server_scripts/starter_kit.js"
+hash = "e47c449484e01e6e011c71ac827009755700e5589b91a3133e8063533201f547"
+
+[[files]]
 file = "kubejs/server_scripts/trader_missions.js"
 hash = "0c6696f4274601001835f7fb2a5352ad8aee823f967432a6ef5fd9ad4ab2b9f4"
 
