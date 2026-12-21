@@ -1,7 +1,8 @@
 // 7 Days to Mine - 7-Day Horde & Dimension Escalation
 const HORDE_INTERVAL = 7;
-// Dusk (13000) to dawn (23000)
-const HORDE_DURATION = 10000;
+// Dusk (13000) to dawn (23000) is 10000 day ticks. Time Control runs the night at
+// 2 day ticks per server tick (300s night), so the horde lasts 5000 server ticks.
+const HORDE_DURATION = 5000;
 
 LevelEvents.tick(event => {
   const { level, server } = event;
@@ -13,13 +14,19 @@ LevelEvents.tick(event => {
 
   if (day % HORDE_INTERVAL !== 0) return;
 
-  // Dusk warning (tick 12000)
-  if (timeOfDay === 12000) {
+  // Time Control makes dayTime jump several ticks per server tick, and /time set can
+  // skip values, so use ranges and persistent per-day markers instead of exact ticks.
+  const data = server.persistentData;
+
+  // Dusk warning (from tick 12000, once per horde day)
+  if (timeOfDay >= 12000 && timeOfDay < 23000 && data.getInt('lastWarningDay') !== day) {
+    data.putInt('lastWarningDay', day);
     server.tell(Text.red(`Day ${day}: Blood Moon rising. The horde is coming tonight.`));
   }
 
-  // Nightfall start (tick 13000)
-  if (timeOfDay === 13000) {
+  // Nightfall start (from tick 13000, once per horde day)
+  if (timeOfDay >= 13000 && timeOfDay < 23000 && data.getInt('lastHordeDay') !== day) {
+    data.putInt('lastHordeDay', day);
     server.players.forEach(player => {
       const dim = player.level.dimension.toString();
       if (dim === 'minecraft:the_nether') {
@@ -33,8 +40,8 @@ LevelEvents.tick(event => {
     });
   }
 
-  // Every 10 seconds during horde night (ticks 13000-23000), spawn extra pressure in the Nether
-  if (timeOfDay >= 13000 && timeOfDay <= 23000 && timeOfDay % 200 === 0) {
+  // Every 10 seconds (game time, not accelerated) during horde night, spawn extra pressure in the Nether
+  if (timeOfDay >= 13000 && timeOfDay <= 23000 && level.getGameTime() % 200 === 0) {
     server.players.forEach(player => {
       if (player.level.dimension.toString() !== 'minecraft:the_nether') return;
 

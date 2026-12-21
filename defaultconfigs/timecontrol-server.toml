@@ -1,0 +1,12 @@
+#Time Control: 20 minute day, 5 minute night
+[system_time]
+	#Synchronize game world time with system time
+	sync_to_system_time = false
+
+[arbitrary_time]
+	#Duration in seconds for an in-game day (ticks 0 to 12000)
+	#Range: 4 ~ 10737360
+	day_length_seconds = 1200
+	#Duration in seconds for an in-game night (ticks 12000 to 24000)
+	#Range: 4 ~ 10737360
+	night_length_seconds = 300

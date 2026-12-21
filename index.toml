@@ -189,6 +189,10 @@ file = "defaultconfigs/securitycraft-server.toml"
 hash = "0431136eb04d0189e0dc83cef51a7ea1aee403cba64cd1b71c2eea82ff930c64"
 
 [[files]]
+file = "defaultconfigs/timecontrol-server.toml"
+hash = "451d7aa1f4947f255fb0efd75d6055d514f1aabd7e224b8b988617cd7d567d72"
+
+[[files]]
 file = "kubejs/data/bountiful/bounty_decrees/bountiful/armorer.json"
 hash = "fdf3bea372121940eba3d14fb499052ecfc513c7a424bbe71c54b150155c8797"
 
@@ -246,7 +250,7 @@ hash = "038c452605d87cedd3e2dc1be1a33d42622cd530308c5c32182dc06bf7110d09"
 
 [[files]]
 file = "kubejs/server_scripts/horde_night.js"
-hash = "a5b801604613992425d4e94aa137850d7b9d3cae6a1634a6798f5988730f1383"
+hash = "b98f2b9bab88c1d8f93352404187996f4dccfe1d358a2cb2ef6f52fa5bb852b7"
 
 [[files]]
 file = "kubejs/server_scripts/starter_kit.js"
@@ -737,6 +741,11 @@ hash = "d1f859de9867b7433305aef1631aa22a436a4c3924474a21c0a22ab5f2093c04"
 metafile = true
 
 [[files]]
+file = "mods/time-control.pw.toml"
+hash = "0c8243213ccc212ee1080704ae35fde4078f9be34695d152126fdb4226a64735"
+metafile = true
+
+[[files]]
 file = "mods/timeless-and-classics-zero.pw.toml"
 hash = "9bfaf7f4d2a7440218859c5173f1b8a6e67751e3dc48eae3fc2f45bfdd756308"
 metafile = true
@@ -778,5 +787,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "0053674876e02b5f5872f283869ba75aa8211b29987e62805991b7988242de80"
+hash = "4fd71fdc2c8898643cda95513a452dfc28a08ac9b62f3c3040d7879a66e26ad9"
 preserve = true
