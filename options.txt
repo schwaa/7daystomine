@@ -29,3 +29,5 @@ key_gui.xaero_minimap_settings:key.keyboard.unknown
 key_key.jei.toggleOverlay:key.keyboard.unknown
 key_key.securitycraft.cameraEmitRedstone:key.keyboard.unknown
 key_quark.keybind.variant_selector:key.keyboard.unknown
+key_key.securitycraft.cameraActivateNightVision:key.keyboard.end
+key_gui.xaero_open_settings:key.keyboard.unknown
