@@ -3,7 +3,7 @@ key_gui.xaero_new_waypoint:key.keyboard.unknown
 key_key.mekanism.feet_mode:key.keyboard.unknown
 key_key.mekanism.head_mode:key.keyboard.unknown
 key_key.tacz.zoom.desc:key.keyboard.unknown
-key_crafting_on_a_stick.key.open_curios:key.keyboard.unknown
+key_crafting_on_a_stick.key.open_curios:key.keyboard.delete
 key_key.easy_villagers.pick_up:key.keyboard.unknown
 key_key.securitycraft.setDefaultViewingDirection:key.keyboard.unknown
 key_quark.keybind.change_hotbar:key.keyboard.unknown
