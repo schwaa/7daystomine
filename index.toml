@@ -250,7 +250,7 @@ hash = "038c452605d87cedd3e2dc1be1a33d42622cd530308c5c32182dc06bf7110d09"
 
 [[files]]
 file = "kubejs/server_scripts/horde_night.js"
-hash = "b98f2b9bab88c1d8f93352404187996f4dccfe1d358a2cb2ef6f52fa5bb852b7"
+hash = "17b7dd542df68dad8936eaab032bf269c8345f42f00f5f33787cd36f195ae392"
 
 [[files]]
 file = "kubejs/server_scripts/starter_kit.js"
