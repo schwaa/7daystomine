@@ -1,0 +1,13 @@
+name = "Trash Cans"
+filename = "trashcans-1.1.3.1-forge-mc1.20.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a21e4de86bfd13a3f2a507f661fae175a676eb98"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10389480
+project-id = 394535
