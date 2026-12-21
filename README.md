@@ -48,7 +48,7 @@ Options > Controls > Key Binds.
 - TACZ: zoom, inspect
 - Ars Nouveau: open book, head curio hotkey
 - Easy Villagers: pick up, cycle trades (sneak + right-click still picks up a villager)
-- Crafting on a Stick: open curios (use the Curios key above)
+- Crafting on a Stick: "Open Crafting on a Stick" (opens the worn workstation; the Curios key does not do this, so bind it if you use the item)
 - SecurityCraft: set default viewing direction, camera emit redstone
 - Quark: change hotbar, variant selector
 - JEI: toggle overlay
