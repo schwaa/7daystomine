@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "LICENSE"
-hash = "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+hash = "7ac49bc5708c43caf337ca2404be2e6aeec5a5056770fdd147e3f7fa14ab4219"
 
 [[files]]
 file = "config/enhancedai/Mobs/Break anger/break_anger_config.json"
