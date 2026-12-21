@@ -38,7 +38,7 @@ hash = "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "19f7ea85a81ad1dc3e165da15b44894774f57992cfb92ff2a3cd369dc2e030b7"
+hash = "9e5330bc2d8c34234e6388936bac756b38afd2f037adf099e8540091125b749f"
 
 [[files]]
 file = "config/lostcities/common.toml"
@@ -150,7 +150,7 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
+hash = "0dce1d61197ceede88326e8e4457742bbb8aa0cb1cbd5168a303b08034854d1a"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -179,6 +179,10 @@ hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 [[files]]
 file = "config/xaerohud.txt"
 hash = "2c571b74f6f008b99773443ab31afa38166bbde4b65191608e676044c7ce7928"
+
+[[files]]
+file = "defaultconfigs/corpse-server.toml"
+hash = "8ad040377cb88069820dd5c52bf2b8fa03063e040e114f41e2a0f2a5d35fc87e"
 
 [[files]]
 file = "defaultconfigs/firstaid-server.toml"
@@ -251,6 +255,10 @@ hash = "038c452605d87cedd3e2dc1be1a33d42622cd530308c5c32182dc06bf7110d09"
 [[files]]
 file = "kubejs/server_scripts/horde_night.js"
 hash = "17b7dd542df68dad8936eaab032bf269c8345f42f00f5f33787cd36f195ae392"
+
+[[files]]
+file = "kubejs/server_scripts/respawn_protection.js"
+hash = "93c795c319e525ec0e0560c1c49f178f1e9edcc21ff1a5c8e317e8ef4523b451"
 
 [[files]]
 file = "kubejs/server_scripts/starter_kit.js"
@@ -388,6 +396,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "e3173aaa4e9078ad7ace2b9ef43ce15ce9919c0b566d8830cea87264f92b3a6a"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "1e56f528d8e21b0cf9c52c3d6deea2a4eafa408170b39a070195dbf66617f373"
 metafile = true
 
 [[files]]
@@ -668,6 +681,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "ca4411ac6d8a9a892948bb63cd0ba52ae5523ca5e257632d6ae8c933b660c5ee"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "2cb8dd9a3944a6430b49916a4fe1b6cf0bd7efd907054f8e679a02717149404f"
 metafile = true
 
 [[files]]

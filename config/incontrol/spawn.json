@@ -1,5 +1,16 @@
 [
   {
+    "mob": [
+      "born_in_chaos_v1:fallen_chaos_knight",
+      "born_in_chaos_v1:nightmare_stalker",
+      "born_in_chaos_v1:skeleton_thrasher",
+      "mutantmonsters:mutant_zombie",
+      "mutantmonsters:mutant_skeleton"
+    ],
+    "maxdaycount": 3,
+    "result": "deny"
+  },
+  {
     "dimension": "minecraft:the_nether",
     "hostile": true,
     "healthmultiply": 1.25,
