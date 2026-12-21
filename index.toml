@@ -182,7 +182,7 @@ hash = "2c571b74f6f008b99773443ab31afa38166bbde4b65191608e676044c7ce7928"
 
 [[files]]
 file = "defaultconfigs/corpse-server.toml"
-hash = "8ad040377cb88069820dd5c52bf2b8fa03063e040e114f41e2a0f2a5d35fc87e"
+hash = "3c5a92d31cdd98ee77265e578419e2790bc6ae082d745871895553834c54b6e8"
 
 [[files]]
 file = "defaultconfigs/firstaid-server.toml"
