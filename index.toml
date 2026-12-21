@@ -14,7 +14,7 @@ hash = "7ea561e710209e18c03bb98ff4a2d4861e668723365b62a9c428e7e8a0cbedc2"
 
 [[files]]
 file = "config/enhancedai/common.toml"
-hash = "f6bc3743e34ac8f7b62272f66e1fe38227a6d45622906a57d6770a806f8155e2"
+hash = "ec8b225c1b1984d3145c809f0bd4246dd153c631a2d067d1da7fca1814627529"
 
 [[files]]
 file = "config/firstaid-client.toml"
@@ -266,7 +266,7 @@ hash = "92914630e47072d526475a00dcbc86dbed32ee7520325e9d3925cb3ec4284e03"
 
 [[files]]
 file = "kubejs/server_scripts/early_game_gates.js"
-hash = "818f90cb5855b3c4550790c465c2de7cea1f285dfffb8b73cf5f61b1b5b2cc26"
+hash = "4ed802eb611dd9b5ccd7697629e0cc77a49e36ed9d1dd8fd8977c66f6934966d"
 
 [[files]]
 file = "kubejs/server_scripts/horde_night.js"
