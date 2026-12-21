@@ -14,7 +14,7 @@ hash = "7ea561e710209e18c03bb98ff4a2d4861e668723365b62a9c428e7e8a0cbedc2"
 
 [[files]]
 file = "config/enhancedai/common.toml"
-hash = "d67e00a22ca8f84da30375ff25589849f7914d11f666be1408b79e610924ff9a"
+hash = "f6bc3743e34ac8f7b62272f66e1fe38227a6d45622906a57d6770a806f8155e2"
 
 [[files]]
 file = "config/firstaid-client.toml"
@@ -42,7 +42,7 @@ hash = "9e5330bc2d8c34234e6388936bac756b38afd2f037adf099e8540091125b749f"
 
 [[files]]
 file = "config/lostcities/common.toml"
-hash = "64aa0ed138da5b7a317e2671d1fd8222284eb3fe0ff83d6a5f665e61f6a067dd"
+hash = "06dd48e852a1873f2a3dc5fde7a45ae1868b11194e8063b0153f99e3e86322d0"
 
 [[files]]
 file = "config/lostcities/profiles/ancient.json"
@@ -193,6 +193,10 @@ file = "defaultconfigs/securitycraft-server.toml"
 hash = "0431136eb04d0189e0dc83cef51a7ea1aee403cba64cd1b71c2eea82ff930c64"
 
 [[files]]
+file = "defaultconfigs/solcarrot-server.toml"
+hash = "b501076e529cfe7998b1e6770c37a4c82cb2ffea3d5cbbf3a327bf4385fd1b2d"
+
+[[files]]
 file = "defaultconfigs/timecontrol-server.toml"
 hash = "451d7aa1f4947f255fb0efd75d6055d514f1aabd7e224b8b988617cd7d567d72"
 
@@ -253,16 +257,28 @@ file = "kubejs/data/bountiful/bounty_pools/bountiful/sdtm_rews.json"
 hash = "038c452605d87cedd3e2dc1be1a33d42622cd530308c5c32182dc06bf7110d09"
 
 [[files]]
+file = "kubejs/data/enhancedcelestials/enhancedcelestials/lunar/event/blood_moon.json"
+hash = "1b4a28ffcba9f291503079b191871cbd2b2494cc404d5f6955271cc1fb9c3244"
+
+[[files]]
+file = "kubejs/data/enhancedcelestials/enhancedcelestials/lunar/event/super_blood_moon.json"
+hash = "92914630e47072d526475a00dcbc86dbed32ee7520325e9d3925cb3ec4284e03"
+
+[[files]]
+file = "kubejs/server_scripts/early_game_gates.js"
+hash = "818f90cb5855b3c4550790c465c2de7cea1f285dfffb8b73cf5f61b1b5b2cc26"
+
+[[files]]
 file = "kubejs/server_scripts/horde_night.js"
 hash = "17b7dd542df68dad8936eaab032bf269c8345f42f00f5f33787cd36f195ae392"
 
 [[files]]
 file = "kubejs/server_scripts/respawn_protection.js"
-hash = "93c795c319e525ec0e0560c1c49f178f1e9edcc21ff1a5c8e317e8ef4523b451"
+hash = "57c609ee1538f74c543680ada6542604bd02ef7ff0b1e7aad449444ac62d362c"
 
 [[files]]
 file = "kubejs/server_scripts/starter_kit.js"
-hash = "e47c449484e01e6e011c71ac827009755700e5589b91a3133e8063533201f547"
+hash = "5ba12afec32852762630fcdea41c7fa796c5457b8edcb1769c7186a462299cdb"
 
 [[files]]
 file = "kubejs/server_scripts/trader_missions.js"
@@ -396,6 +412,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "e3173aaa4e9078ad7ace2b9ef43ce15ce9919c0b566d8830cea87264f92b3a6a"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "58bf97ca61f74ea9a540f6e6090aef631155748c49b83a7a338b34d8dece9109"
 metafile = true
 
 [[files]]

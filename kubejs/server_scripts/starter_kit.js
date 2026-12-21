@@ -11,6 +11,7 @@ PlayerEvents.loggedIn(event => {
   player.give(Item.of('minecraft:cooked_beef', 8));
   player.give(Item.of('minecraft:torch', 16));
   player.give(Item.of('firstaid:bandage', 4));
+  player.give(Item.of('firstaid:plaster', 8));
   player.give(Item.of('sophisticatedbackpacks:backpack'));
 
   player.tell(Text.gold('[7 Days to Mine] Every 7th night brings a Blood Moon horde. Zombies will dig through weak walls.'));
