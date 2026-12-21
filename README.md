@@ -25,6 +25,8 @@ Options > Controls > Key Binds.
 | End | SecurityCraft: camera night vision |
 | Insert | Iron Jetpacks: hover |
 | Delete | Crafting on a Stick: open workstation |
+| F6 | Quark: sort player inventory |
+| F7 | Quark: sort container inventory |
 
 ### Kept on their usual keys
 

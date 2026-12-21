@@ -32,3 +32,5 @@ key_quark.keybind.variant_selector:key.keyboard.unknown
 key_key.securitycraft.cameraActivateNightVision:key.keyboard.end
 key_gui.xaero_open_settings:key.keyboard.unknown
 key_keybind.ironjetpacks.hover:key.keyboard.insert
+key_quark.keybind.sort_player:key.keyboard.f6
+key_quark.keybind.sort_container:key.keyboard.f7
