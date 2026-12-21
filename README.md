@@ -23,6 +23,7 @@ Options > Controls > Key Binds.
 | ' | Curios: open |
 | Home | Alex's Caves: special ability |
 | End | SecurityCraft: camera night vision |
+| Insert | Iron Jetpacks: hover |
 
 ### Kept on their usual keys
 
@@ -31,7 +32,7 @@ Options > Controls > Key Binds.
 | B | Sophisticated Backpacks: open backpack |
 | C | TACZ: crawl |
 | G | TACZ: fire select |
-| H | Iron Jetpacks: hover |
+| H | First Aid: show wounds |
 | R | TACZ: reload |
 | V | TACZ: melee |
 | X / Z | Ars Nouveau: next / previous spell slot |
@@ -50,5 +51,4 @@ Options > Controls > Key Binds.
 - Crafting on a Stick: open curios (use the Curios key above)
 - SecurityCraft: set default viewing direction, camera emit redstone
 - Quark: change hotbar, variant selector
-- First Aid: show wounds
 - JEI: toggle overlay
