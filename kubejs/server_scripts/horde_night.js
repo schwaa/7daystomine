@@ -15,18 +15,21 @@ LevelEvents.tick(event => {
   if (day % HORDE_INTERVAL !== 0) return;
 
   // Time Control makes dayTime jump several ticks per server tick, and /time set can
-  // skip values, so use ranges and persistent per-day markers instead of exact ticks.
+  // skip or rewind values, so use ranges and one persistent fired marker per event per
+  // day (a single "last day" value would replay events after a rewind such as 7 -> 14 -> 7).
   const data = server.persistentData;
+  const warnedKey = `hordeWarned_${day}`;
+  const startedKey = `hordeStarted_${day}`;
 
   // Dusk warning (from tick 12000, once per horde day)
-  if (timeOfDay >= 12000 && timeOfDay < 23000 && data.getInt('lastWarningDay') !== day) {
-    data.putInt('lastWarningDay', day);
+  if (timeOfDay >= 12000 && timeOfDay < 23000 && !data.getBoolean(warnedKey)) {
+    data.putBoolean(warnedKey, true);
     server.tell(Text.red(`Day ${day}: Blood Moon rising. The horde is coming tonight.`));
   }
 
   // Nightfall start (from tick 13000, once per horde day)
-  if (timeOfDay >= 13000 && timeOfDay < 23000 && data.getInt('lastHordeDay') !== day) {
-    data.putInt('lastHordeDay', day);
+  if (timeOfDay >= 13000 && timeOfDay < 23000 && !data.getBoolean(startedKey)) {
+    data.putBoolean(startedKey, true);
     server.players.forEach(player => {
       const dim = player.level.dimension.toString();
       if (dim === 'minecraft:the_nether') {
