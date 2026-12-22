@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:iron_block",
+    "minecraft:iron_bars",
+    "minecraft:iron_door",
+    "minecraft:iron_trapdoor",
+    "minecraft:chain",
+    "minecraft:raw_iron_block",
+    "minecraft:anvil",
+    "minecraft:chipped_anvil",
+    "minecraft:damaged_anvil",
+    "mekanism:block_steel",
+    "quark:iron_plate",
+    "quark:iron_plate_slab",
+    "quark:iron_plate_stairs",
+    "quark:iron_pillar",
+    "quark:grate",
+    "supplementaries:iron_gate",
+    "create:industrial_iron_block"
+  ]
+}

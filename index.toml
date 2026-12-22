@@ -14,7 +14,7 @@ hash = "7ea561e710209e18c03bb98ff4a2d4861e668723365b62a9c428e7e8a0cbedc2"
 
 [[files]]
 file = "config/enhancedai/common.toml"
-hash = "ec8b225c1b1984d3145c809f0bd4246dd153c631a2d067d1da7fca1814627529"
+hash = "bd69259a3685b76be7d1e65698032179eb4d91093634cdab44d03f069d3ce459"
 
 [[files]]
 file = "config/firstaid-client.toml"
@@ -257,6 +257,10 @@ file = "kubejs/data/bountiful/bounty_pools/bountiful/sdtm_rews.json"
 hash = "038c452605d87cedd3e2dc1be1a33d42622cd530308c5c32182dc06bf7110d09"
 
 [[files]]
+file = "kubejs/data/enhancedai/tags/blocks/miner_blacklist.json"
+hash = "eb0276e5a79e32efd055179381633405436c3df929a03e4bb3c6db75e596b843"
+
+[[files]]
 file = "kubejs/data/enhancedcelestials/enhancedcelestials/lunar/event/blood_moon.json"
 hash = "1b4a28ffcba9f291503079b191871cbd2b2494cc404d5f6955271cc1fb9c3244"
 
@@ -266,7 +270,7 @@ hash = "92914630e47072d526475a00dcbc86dbed32ee7520325e9d3925cb3ec4284e03"
 
 [[files]]
 file = "kubejs/server_scripts/early_game_gates.js"
-hash = "4ed802eb611dd9b5ccd7697629e0cc77a49e36ed9d1dd8fd8977c66f6934966d"
+hash = "cd0b41b9f9a9d8d9600e90cb90eedcd1b7049ac3c794f082050af641b961c12e"
 
 [[files]]
 file = "kubejs/server_scripts/horde_night.js"

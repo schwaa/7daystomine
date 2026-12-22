@@ -1,13 +1,15 @@
 // 7 Days to Mine - early-game gates
-// Enhanced AI "miner" mobs dig with the pickaxe in their offhand. Until Day 8 (after the
-// first Horde Night) switch the miner ability off and strip pickaxes so nothing mines.
+// Until Day 8 (after the first Horde Night), disable Enhanced AI's miner ability
+// and remove digging tools and tagged pickaxes from both hands.
 const MINER_GATE_LAST_DAY = 7;
 const PICKAXE_TAGS = ['minecraft:pickaxes', 'forge:tools/pickaxes'];
 
 const MobClass = Java.loadClass('net.minecraft.world.entity.Mob');
+const DiggerItem = Java.loadClass('net.minecraft.world.item.DiggerItem');
 const MinerMobs = Java.loadClass('insane96mcp.enhancedai.modules.mobs.miner.MinerMobs');
 
-const isPickaxe = stack => !stack.empty && PICKAXE_TAGS.some(tag => stack.hasTag(tag));
+const isDiggingTool = stack => !stack.empty &&
+  (stack.getItem() instanceof DiggerItem || PICKAXE_TAGS.some(tag => stack.hasTag(tag)));
 
 EntityEvents.spawned(event => {
   const { entity } = event;
@@ -29,7 +31,7 @@ EntityEvents.spawned(event => {
       MinerMobs.MINER.apply(entity, false);
     }
 
-    if (isPickaxe(entity.offHandItem)) entity.setOffHandItem(Item.empty);
-    if (isPickaxe(entity.mainHandItem)) entity.setMainHandItem(Item.empty);
+    if (isDiggingTool(entity.offHandItem)) entity.setOffHandItem(Item.empty);
+    if (isDiggingTool(entity.mainHandItem)) entity.setMainHandItem(Item.empty);
   });
 });
